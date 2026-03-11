@@ -1,0 +1,63 @@
+/* make the css for the toast notifications here*/
+
+.toast-container {
+  position: absolute;
+  right: 0;
+  top: 5px;
+  z-index: 10;
+  text-align: left;
+  padding: 1rem;
+  box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.toast-img {
+  height: 40px;
+  width: 40px;
+  padding: 8px;
+}
+.x-img {
+  height: 20px;
+  width: 15px;
+  position: absolute;
+  top: 5px;
+  right: 5px;
+}
+.toast-flex {
+  display: flex;
+  flex-direction: row;
+}
+.toast-fail {
+  background-color: #ffebee;
+  color: #c62828;
+}
+.toast-fail h3 {
+  color: #c62828;
+}
+.toast-success {
+  background-color: #e8f5e9;
+  color: #388e3c;
+}
+.toast-success h3 {
+  color: #388e3c;
+}
+
+.toast-hidden {
+  display: none;
+}
+
+.toast-visible {
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .toast-img {
+    height: 80px;
+    width: 80px;
+  }
+}
+
+@media (min-width: 1025px) {
+}
+
+@media (min-width: 2550px) {
+}

@@ -1,0 +1,35 @@
+{
+  "name": "edu-gate",
+  "version": "1.0.0",
+  "description": "The frontend part of edugate",
+  "engines": {
+    "node": ">=20.13.1",
+    "npm": ">=10.5.2"
+  },
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node ./src/index.js",
+    "live": "live-server"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sulenchy/edu-gate.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sulenchy/edu-gate/issues"
+  },
+  "homepage": "https://github.com/sulenchy/edu-gate#readme",
+  "directories": {
+    "doc": "docs"
+  },
+  "keywords": [],
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "live-server": "^1.2.2"
+  }
+}
